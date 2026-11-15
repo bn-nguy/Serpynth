@@ -1,10 +1,7 @@
 # Serpynth!
 
 Serpynth is a Discord bot I develop.
-He isn't much use to you if you want to moderate your server, but is great
-at entertainment.
-
-Serpynth was my first ever project in Python, and over time it grew to be a much larger project than I had ever would have expected.
+He isn't much use to you if you want to moderate your server, but is great at entertainment.
 
 Invite Serpynth to your server through
 [this link.](https://discord.com/oauth2/authorize?client_id=743131027786170509&permissions=931135222&scope=bot)
@@ -23,15 +20,6 @@ Invite Serpynth to your server through
 - Music for your voice channels
 - A PvP-based currency system (WIP)
 - And more!
-
-### Does NOT Include:
-- Peanuts or tree nuts
-- A 1-week free trial of Premium
-- A free audiobook when you sign up
-- 10,000 gems and a random hero
-- A Certificate of Participation
-- A Nebula subscription for free
-- 60% OFF for the first 150 people to click [this link](https://discord.com/oauth2/authorize?client_id=743131027786170509&permissions=931135222&scope=bot)
 
 I'm planning on keeping Serpynth relatively small and unverified, so
 go ahead and ask me any questions, give me any suggestions, and I'll most likely answer.
